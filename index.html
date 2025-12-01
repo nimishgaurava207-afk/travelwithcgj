@@ -1,0 +1,1642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+ <title>TravelWithCGJ | Champaran Global Journeys – India & Worldwide Travel Guides</title>
+<meta name="description" content="TravelWithCGJ (Champaran Global Journeys) is a premium travel brand based in India with a global footprint across Europe, Japan, Australia, New Zealand, Dubai, and Sri Lanka, offering expert guides and curated itineraries." />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Basic SEO -->
+  <meta name="keywords" content="travel guides, itineraries, India travel, budget travel, luxury travel, TravelWithCGJ" />
+  <link rel="canonical" href="https://www.travelwithcgj.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="TravelWithCGJ | Travel Guides & Smart Itineraries" />
+  <meta property="og:description" content="Plan smarter, safer, and happier trips with TravelWithCGJ travel guides, itineraries, hotel reviews, and tips." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.travelwithcgj.com/" />
+  <meta property="og:image" content="https://images.pexels.com/photos/346885/pexels-photo-346885.jpeg" />
+
+  <!-- Styles -->
+  <style>
+    :root {
+      --primary: #2b8cfc;       /* sky blue */
+      --accent: #ff7b47;        /* sunset orange */
+      --bg: #ffffff;
+      --bg-soft: #f5f7fb;
+      --text: #1b1f3b;
+      --muted: #6b7280;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow-soft: 0 18px 45px rgba(15, 23, 42, 0.12);
+      --transition-base: 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(180deg, #f4f7ff 0%, #ffffff 30%);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Layout */
+    .container {
+      width: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(18px);
+      background: rgba(255, 255, 255, 0.85);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 70px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text);
+    }
+
+    .logo-pill {
+      width: 32px;
+      height: 32px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 0.85rem;
+      box-shadow: 0 10px 30px rgba(37, 99, 235, 0.4);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.6rem;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a {
+      position: relative;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -4px;
+      width: 0;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      transition: width var(--transition-base);
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-cta {
+      padding: 0.5rem 1.1rem;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff;
+      font-size: 0.9rem;
+      font-weight: 600;
+      box-shadow: 0 12px 30px rgba(37, 99, 235, 0.35);
+      border: none;
+      cursor: pointer;
+      transition: transform var(--transition-base), box-shadow var(--transition-base);
+    }
+
+    .nav-cta:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 45px rgba(37, 99, 235, 0.45);
+    }
+
+    .nav-toggle {
+      display: none;
+      border: none;
+      background: none;
+      font-size: 1.5rem;
+    }
+
+    main {
+      padding-bottom: 4rem;
+    }
+
+    section {
+      padding: 4rem 0;
+    }
+
+    /* Hero */
+    .hero {
+      padding-top: 3.5rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.1fr);
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.2rem 0.75rem;
+      border-radius: 999px;
+      background: rgba(37, 99, 235, 0.08);
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 4vw, 3.4rem);
+      line-height: 1.1;
+      margin: 1.2rem 0 0.8rem;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-subtitle {
+      color: var(--muted);
+      max-width: 34rem;
+      font-size: 0.98rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin: 1.8rem 0 1.2rem;
+    }
+
+    .btn-primary {
+      padding: 0.8rem 1.4rem;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      box-shadow: 0 16px 40px rgba(37, 99, 235, 0.4);
+      transition: transform var(--transition-base), box-shadow var(--transition-base);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 22px 55px rgba(37, 99, 235, 0.55);
+    }
+
+    .btn-ghost {
+      padding: 0.8rem 1.2rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      background: #ffffffc7;
+      color: var(--text);
+      font-size: 0.92rem;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      cursor: pointer;
+      transition: background var(--transition-base), border-color var(--transition-base);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--primary);
+      background: #ffffff;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.8rem;
+      margin-top: 1.2rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .hero-meta strong {
+      display: block;
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+
+    .hero-media {
+      position: relative;
+    }
+
+    .hero-card {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      isolation: isolate;
+    }
+
+    .hero-card img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      filter: saturate(1.1);
+      transform: scale(1.03);
+    }
+
+    .hero-gradient {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 10% 0, rgba(43, 140, 252, 0.35), transparent 55%),
+                  radial-gradient(circle at 90% 100%, rgba(255, 123, 71, 0.4), transparent 55%);
+      mix-blend-mode: soft-light;
+    }
+
+    .hero-pill {
+      position: absolute;
+      left: 1.4rem;
+      bottom: 1.4rem;
+      padding: 0.6rem 0.9rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.80);
+      color: #e5e7eb;
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      backdrop-filter: blur(12px);
+      font-size: 0.8rem;
+    }
+
+    .hero-pill span.badge {
+      padding: 0.16rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(59, 130, 246, 0.3);
+      color: #e0f2fe;
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .floating-card {
+      position: absolute;
+      top: 10%;
+      right: -10%;
+      padding: 0.8rem 1rem;
+      border-radius: 16px;
+      background: #ffffff;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.25);
+      font-size: 0.8rem;
+      width: 180px;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      animation: float 6s ease-in-out infinite;
+    }
+
+    .floating-card strong {
+      font-size: 0.9rem;
+    }
+
+    .floating-card small {
+      color: var(--muted);
+    }
+
+    .floating-card progress {
+      width: 100%;
+      height: 6px;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translate3d(0, 0, 0); }
+      50% { transform: translate3d(-4px, -10px, 0); }
+    }
+
+    /* Section headings */
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 1.5rem;
+      gap: 1rem;
+    }
+
+    .section-header h2 {
+      font-size: 1.6rem;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 0.9rem;
+      max-width: 26rem;
+    }
+
+    /* Destinations slider */
+    .slider {
+      display: flex;
+      gap: 1.4rem;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 0.5rem;
+    }
+
+    .slider::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .slider::-webkit-scrollbar-thumb {
+      background: rgba(148, 163, 184, 0.5);
+      border-radius: 999px;
+    }
+
+    .dest-card {
+      min-width: 240px;
+      max-width: 280px;
+      background: #fff;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: 0 14px 36px rgba(15, 23, 42, 0.12);
+      scroll-snap-align: start;
+      transition: transform var(--transition-base), box-shadow var(--transition-base);
+      cursor: pointer;
+    }
+
+    .dest-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 50px rgba(15, 23, 42, 0.18);
+    }
+
+    .dest-media {
+      position: relative;
+      height: 170px;
+      overflow: hidden;
+    }
+
+    .dest-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.05);
+      transition: transform 0.8s ease-out;
+    }
+
+    .dest-card:hover .dest-media img {
+      transform: scale(1.12);
+    }
+
+    .dest-badge {
+      position: absolute;
+      left: 0.8rem;
+      bottom: 0.8rem;
+      padding: 0.18rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(15, 23, 42, 0.75);
+      color: #e5e7eb;
+      font-size: 0.7rem;
+    }
+
+    .dest-body {
+      padding: 0.9rem 0.95rem 0.95rem;
+      font-size: 0.85rem;
+    }
+
+    .dest-body h3 {
+      font-size: 1rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .dest-meta {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 0.4rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Itineraries */
+    .itinerary-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 1.2rem;
+      font-size: 0.85rem;
+    }
+
+    .pill {
+      padding: 0.4rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.6);
+      color: var(--muted);
+      cursor: pointer;
+      background: #ffffffb8;
+      transition: background var(--transition-base), color var(--transition-base), border-color var(--transition-base);
+    }
+
+    .pill.active {
+      background: linear-gradient(120deg, var(--primary), var(--accent));
+      border-color: transparent;
+      color: #fff;
+    }
+
+    .itinerary-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: var(--radius-md);
+      padding: 1.1rem 1.15rem;
+      box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08);
+      font-size: 0.9rem;
+      transition: transform var(--transition-base), box-shadow var(--transition-base);
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 55px rgba(15, 23, 42, 0.15);
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin: 0.4rem 0 0.5rem;
+      font-size: 0.76rem;
+    }
+
+    .tag {
+      padding: 0.16rem 0.55rem;
+      border-radius: 999px;
+      background: rgba(37, 99, 235, 0.08);
+      color: var(--primary);
+    }
+
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 0.5rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    ul {
+      padding-left: 1.1rem;
+      margin-top: 0.45rem;
+      font-size: 0.86rem;
+    }
+
+    /* Quick tips */
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .tip {
+      padding: 1rem 1.1rem;
+      border-radius: var(--radius-md);
+      background: #fff;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+      font-size: 0.86rem;
+    }
+
+    .tip strong {
+      display: block;
+      margin-bottom: 0.25rem;
+    }
+
+    /* Testimonials */
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.2rem;
+    }
+
+    .testimonial {
+      padding: 1rem 1.1rem;
+      background: #fff;
+      border-radius: var(--radius-md);
+      box-shadow: 0 14px 40px rgba(15, 23, 42, 0.08);
+      font-size: 0.86rem;
+    }
+
+    .testimonial-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 0.6rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* Newsletter */
+    .newsletter {
+      margin-top: 2rem;
+      padding: 1.2rem 1.4rem;
+      border-radius: var(--radius-lg);
+      background: linear-gradient(135deg, rgba(43, 140, 252, 0.08), rgba(255, 123, 71, 0.08));
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 1.2rem;
+      align-items: center;
+      font-size: 0.9rem;
+    }
+
+    .newsletter form {
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .input {
+      flex: 1;
+      min-width: 0;
+      padding: 0.75rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.8);
+      font-size: 0.9rem;
+    }
+
+    /* Destinations categories */
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 1rem;
+    }
+
+    .category-card {
+      padding: 0.9rem 1rem;
+      border-radius: var(--radius-md);
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      background: #ffffffb8;
+      cursor: pointer;
+      font-size: 0.9rem;
+      transition: border-color var(--transition-base), box-shadow var(--transition-base), transform var(--transition-base), background var(--transition-base);
+    }
+
+    .category-card.active,
+    .category-card:hover {
+      border-color: var(--primary);
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+      transform: translateY(-4px);
+      background: #fff;
+    }
+
+    .category-card span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.8rem;
+      margin-top: 0.15rem;
+    }
+
+    .destinations-grid {
+      margin-top: 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.2rem;
+    }
+
+    /* Blog */
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .blog-card {
+      border-radius: var(--radius-md);
+      background: #fff;
+      box-shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
+      overflow: hidden;
+      font-size: 0.9rem;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .blog-card img {
+      height: 160px;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .blog-body {
+      padding: 0.9rem 1rem 1rem;
+      flex: 1;
+    }
+
+    .blog-body h3 {
+      font-size: 1rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .blog-meta {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 0.5rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .badge-mission {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.08);
+      color: #059669;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .about-card {
+      padding: 1.1rem 1.2rem;
+      border-radius: var(--radius-md);
+      background: #fff;
+      box-shadow: 0 14px 40px rgba(15, 23, 42, 0.08);
+      font-size: 0.9rem;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.8rem;
+    }
+
+    label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 500;
+      margin-bottom: 0.18rem;
+    }
+
+    textarea {
+      width: 100%;
+      padding: 0.75rem 0.9rem;
+      border-radius: 14px;
+      border: 1px solid rgba(148, 163, 184, 0.8);
+      min-height: 120px;
+      resize: vertical;
+      font-family: inherit;
+      font-size: 0.9rem;
+    }
+
+    .contact-info {
+      font-size: 0.9rem;
+      padding: 1rem 1.1rem;
+      border-radius: var(--radius-md);
+      background: #fff;
+      box-shadow: 0 12px 34px rgba(15, 23, 42, 0.08);
+    }
+
+    .contact-info p {
+      margin-bottom: 0.4rem;
+    }
+
+    .social-row {
+      display: flex;
+      gap: 0.6rem;
+      margin-top: 0.4rem;
+      font-size: 0.85rem;
+    }
+
+    .social-pill {
+      padding: 0.4rem 0.7rem;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.16);
+      cursor: pointer;
+    }
+
+    /* Destination template (example section) */
+    .destination-layout {
+      margin-top: 1.5rem;
+      display: grid;
+      grid-template-columns: minmax(0, 1.6fr) minmax(0, 1.1fr);
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .destination-layout h3 {
+      margin-top: 0.8rem;
+      font-size: 1.1rem;
+    }
+
+    .destination-layout .sub {
+      margin-top: 0.4rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .destination-sidebar {
+      padding: 1rem 1.1rem;
+      border-radius: var(--radius-md);
+      background: #fff;
+      box-shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
+      font-size: 0.88rem;
+    }
+
+    .map-embed {
+      margin-top: 0.6rem;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(148, 163, 184, 0.5);
+      height: 220px;
+    }
+
+    /* Blog comments (simple) */
+    .comments {
+      margin-top: 1.2rem;
+      padding-top: 0.9rem;
+      border-top: 1px solid rgba(148, 163, 184, 0.3);
+      font-size: 0.88rem;
+    }
+
+    .comment {
+      margin-top: 0.6rem;
+      padding: 0.7rem 0.8rem;
+      border-radius: 12px;
+      background: #f9fafb;
+    }
+
+    .comment small {
+      color: var(--muted);
+      display: block;
+      margin-top: 0.2rem;
+      font-size: 0.76rem;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid rgba(148, 163, 184, 0.3);
+      padding: 1.6rem 0 2.2rem;
+      font-size: 0.82rem;
+      color: var(--muted);
+      background: #fffffffa;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.5fr) repeat(2, minmax(0, 1fr));
+      gap: 1.4rem;
+    }
+
+    .footer-grid h4 {
+      margin-bottom: 0.4rem;
+      color: var(--text);
+    }
+
+    .footer-links a {
+      display: block;
+      margin-bottom: 0.2rem;
+    }
+
+    .footer-bottom {
+      margin-top: 1.2rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    /* Search bar (global) */
+    .search-bar {
+      margin-top: 1.5rem;
+      display: flex;
+      gap: 0.6rem;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      flex: 1;
+      padding: 0.75rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.9);
+      font-size: 0.9rem;
+    }
+
+    .search-btn {
+      padding: 0.75rem 1.1rem;
+      border-radius: 999px;
+      border: none;
+      background: #0f172ab8;
+      color: #fff;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+
+    /* Animations on scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .about-grid,
+      .contact-grid,
+      .destination-layout,
+      .newsletter {
+        grid-template-columns: minmax(0, 1fr);
+      }
+
+      .floating-card {
+        display: none;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        position: fixed;
+        inset: 70px 0 auto 0;
+        padding: 0.9rem 1.25rem 1rem;
+        background: rgba(255, 255, 255, 0.98);
+        border-bottom: 1px solid rgba(148, 163, 184, 0.3);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.8rem;
+        transform: translateY(-120%);
+        transition: transform var(--transition-base);
+      }
+
+      .nav-links.open {
+        transform: translateY(0);
+      }
+
+      .nav-cta {
+        display: none;
+      }
+
+      .nav-toggle {
+        display: block;
+      }
+
+      section {
+        padding: 3rem 0;
+      }
+
+      .hero {
+        padding-top: 2.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <div class="logo">
+      <div class="logo-pill">CGJ</div>
+      <span>TravelWithCGJ</span>
+    </div>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#itineraries">Itineraries</a>
+      <a href="#blog">Blog</a>
+      <a href="#about">About</a>
+      <a href="#contact">Support</a>
+    </nav>
+    <button class="nav-cta" onclick="document.getElementById('newsletter').scrollIntoView({behavior:'smooth'})">
+      Start Exploring →
+    </button>
+    <button class="nav-toggle" aria-label="Toggle navigation" onclick="toggleNav()">☰</button>
+  </div>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section id="home" class="hero container">
+    <div class="hero-grid">
+      <div class="hero-copy reveal">
+        <span class="eyebrow">Smart itineraries • Real stories</span>
+        <h1>Explore the world with <span>TravelWithCGJ</span></h1>
+        <p class="hero-subtitle">
+          Premium travel guides, hand‑built itineraries, and honest reviews to help you travel smarter, safer, and happier—across India and the globe.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-primary" onclick="document.getElementById('destinations').scrollIntoView({behavior:'smooth'})">
+            Start Exploring
+          </button>
+          <button class="btn-ghost" onclick="document.getElementById('itineraries').scrollIntoView({behavior:'smooth'})">
+            Browse Sample Itineraries
+          </button>
+        </div>
+        <div class="hero-meta">
+          <div>
+            <strong>50+ curated trips</strong>
+            Ready‑to‑use 3, 5 and 7‑day plans.
+          </div>
+          <div>
+            <strong>India + Global focus</strong>
+            From Ladakh to Lisbon and beyond.
+          </div>
+          <div>
+            <strong>Travel‑blogger voice</strong>
+            Real tips, no fluff, no spam.
+          </div>
+        </div>
+
+        <!-- Global search -->
+        <div class="search-bar">
+          <input class="search-input" type="search" placeholder="Search destinations, countries, or travel themes..." />
+          <button class="search-btn">Search</button>
+        </div>
+      </div>
+      <div class="hero-media reveal">
+        <div class="hero-card">
+          <!-- Free stock hero image from Pexels/Unsplash–replace with hosted asset for production. [web:5] -->
+          <img src="https://images.pexels.com/photos/346885/pexels-photo-346885.jpeg" alt="A traveler overlooking a scenic coastline at sunset" loading="lazy" />
+          <div class="hero-gradient"></div>
+          <div class="hero-pill">
+            <span class="badge">Featured Trip</span>
+            Bali • 7‑day beach & temples escape
+          </div>
+        </div>
+        <div class="floating-card">
+          <strong>Average trip rating ★ 4.8</strong>
+          <small>Trusted by solo travelers, couples, and families.</small>
+          <progress value="96" max="100"></progress>
+          <small>96% of readers say the guides saved them time and money.</small>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured destinations slider -->
+    <section class="reveal" style="margin-top:3rem;">
+      <div class="section-header">
+        <h2>Featured destinations</h2>
+        <p>Premium, tried‑and‑tested places that balance adventure, comfort, and value for money.</p>
+      </div>
+      <div class="slider">
+        <article class="dest-card">
+          <div class="dest-media">
+            <img src="https://images.pexels.com/photos/169647/pexels-photo-169647.jpeg" alt="Snow peaks and monastery in Ladakh" loading="lazy" />
+            <span class="dest-badge">India • Mountains</span>
+          </div>
+          <div class="dest-body">
+            <h3>Ladakh Road Trip</h3>
+            <p>High‑altitude passes, monasteries, and starry night skies in the Indian Himalayas.</p>
+            <div class="dest-meta">
+              <span>Best: Jun–Sep</span>
+              <span>From ₹18,000</span>
+            </div>
+          </div>
+        </article>
+        <article class="dest-card">
+          <div class="dest-media">
+            <img src="https://images.pexels.com/photos/753626/pexels-photo-753626.jpeg" alt="Greek island white houses and blue sea" loading="lazy" />
+            <span class="dest-badge">Europe • Beaches</span>
+          </div>
+          <div class="dest-body">
+            <h3>Greek Island Hopping</h3>
+            <p>Slow ferries, hidden coves, and cliff‑top sunsets across the Aegean.</p>
+            <div class="dest-meta">
+              <span>Best: May–Oct</span>
+              <span>From €700</span>
+            </div>
+          </div>
+        </article>
+        <article class="dest-card">
+          <div class="dest-media">
+            <img src="https://images.pexels.com/photos/1090638/pexels-photo-1090638.jpeg" alt="Dubai skyline at night" loading="lazy" />
+            <span class="dest-badge">Middle East • City</span>
+          </div>
+          <div class="dest-body">
+            <h3>Dubai Stopover</h3>
+            <p>Desert safaris, futuristic skylines, and luxe shopping in 3–4 days.</p>
+            <div class="dest-meta">
+              <span>Best: Nov–Mar</span>
+              <span>From $450</span>
+            </div>
+          </div>
+        </article>
+        <article class="dest-card">
+          <div class="dest-media">
+            <img src="https://images.pexels.com/photos/219692/pexels-photo-219692.jpeg" alt="Tropical beach in Goa" loading="lazy" />
+            <span class="dest-badge">India • Beaches</span>
+          </div>
+          <div class="dest-body">
+            <h3>South Goa Slow Stay</h3>
+            <p>Quiet beaches, boutique stays, and coastal food trails in Goa.</p>
+            <div class="dest-meta">
+              <span>Best: Oct–Feb</span>
+              <span>From ₹9,000</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Quick tips -->
+    <section class="reveal" style="margin-top:3rem;">
+      <div class="section-header">
+        <h2>Quick travel tips</h2>
+        <p>Fast, practical ideas that instantly make every trip smoother and more enjoyable.</p>
+      </div>
+      <div class="tips-grid">
+        <div class="tip">
+          <strong>Pack light, layer smart.</strong>
+          Use a 40L cabin backpack and pack in layers instead of bulky outfits for flexible weather.
+        </div>
+        <div class="tip">
+          <strong>Save on forex fees.</strong>
+          Use a low‑markup forex card and withdraw cash in fewer, larger transactions.
+        </div>
+        <div class="tip">
+          <strong>Screenshot your essentials.</strong>
+          Offline‑save visas, hotel bookings, and map routes in case of poor network.
+        </div>
+        <div class="tip">
+          <strong>Arrive one night early.</strong>
+          Reach your starting city a day before tours or treks to avoid last‑minute stress.
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials & Newsletter -->
+    <section class="reveal" style="margin-top:3rem;">
+      <div class="section-header">
+        <h2>What travelers say</h2>
+        <p>Real stories from people who planned their trips using TravelWithCGJ guides and itineraries.</p>
+      </div>
+      <div class="testimonials">
+        <article class="testimonial">
+          “The 7‑day Ladakh plan was spot on. Altitude tips, day‑wise breakdown, and hotel suggestions saved us from rookie mistakes.”
+          <div class="testimonial-footer">
+            <span>— Aditi & Rahul, India</span>
+            <span>★ 5.0</span>
+          </div>
+        </article>
+        <article class="testimonial">
+          “Loved the mix of famous sights and quiet corners in the Europe itinerary. It felt like traveling with a friend who knows the city.”
+          <div class="testimonial-footer">
+            <span>— Maria, Portugal</span>
+            <span>★ 4.8</span>
+          </div>
+        </article>
+        <article class="testimonial">
+          “Backpacking Southeast Asia felt less scary after reading the budget breakdowns and safety tips. Highly recommend for solo travelers.”
+          <div class="testimonial-footer">
+            <span>— Karan, Solo backpacker</span>
+            <span>★ 4.9</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="newsletter" id="newsletter">
+        <div>
+          <h3>Stay ahead of the crowd</h3>
+          <p>Two emails a month with new itineraries, packing lists, and honest hotel reviews. No spam, just travel gold.</p>
+        </div>
+        <form>
+          <input class="input" type="email" placeholder="Enter your best email" required />
+          <button class="btn-primary" type="submit">Join the newsletter</button>
+        </form>
+      </div>
+    </section>
+  </section>
+
+  <!-- DESTINATIONS PAGE -->
+  <section id="destinations" class="container reveal">
+    <div class="section-header">
+      <h2>Destinations & themes</h2>
+      <p>Browse India, Asia, Europe, the Middle East, America, and hand‑picked themes like beaches, mountains, and budget travel.</p>
+    </div>
+    <div class="category-grid" id="categoryGrid">
+      <div class="category-card active" data-category="india">
+        India
+        <span>Himalayas, beaches, heritage cities, and hidden stays.</span>
+      </div>
+      <div class="category-card" data-category="asia">
+        Asia
+        <span>Thailand, Vietnam, Bali, Singapore, and more.</span>
+      </div>
+      <div class="category-card" data-category="europe">
+        Europe
+        <span>Classic cities and off‑beat countryside escapes.</span>
+      </div>
+      <div class="category-card" data-category="middle-east">
+        Middle East
+        <span>Dubai, Oman, Jordan, and desert adventures.</span>
+      </div>
+      <div class="category-card" data-category="america">
+        America
+        <span>City breaks, road trips, and national parks.</span>
+      </div>
+      <div class="category-card" data-category="beaches">
+        Beaches
+        <span>From Andaman to the Amalfi Coast.</span>
+      </div>
+      <div class="category-card" data-category="mountains">
+        Mountains
+        <span>Trekking, road trips, and ski escapes.</span>
+      </div>
+      <div class="category-card" data-category="budget">
+        Budget Travel
+        <span>Backpacker‑friendly routes and hostels.</span>
+      </div>
+    </div>
+
+    <!-- Destination grid (example data; in CMS, load per category) -->
+    <div class="destinations-grid" id="destinationsGrid">
+      <!-- India example destination -->
+      <article class="card">
+        <h3>Jaipur, Rajasthan</h3>
+        <p>Pink City palaces, rooftop cafes, and weekend‑friendly itineraries.</p>
+        <ul>
+          <li>Best time: November–February.</li>
+          <li>Ideal duration: 2–3 days.</li>
+          <li>Perfect for: Couples, culture lovers, and first‑time India trips.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Coorg, Karnataka</h3>
+        <p>Misty plantations, waterfalls, and slow stays in homestays.</p>
+        <ul>
+          <li>Best time: October–March.</li>
+          <li>Ideal duration: 3–4 days.</li>
+          <li>Perfect for: Families and nature breaks.</li>
+        </ul>
+      </article>
+      <article class="card">
+        <h3>Andaman Islands</h3>
+        <p>White‑sand beaches, clear waters, and relaxed island life.</p>
+        <ul>
+          <li>Best time: November–April.</li>
+          <li>Ideal duration: 5–7 days.</li>
+          <li>Perfect for: Honeymoons and scuba lovers.</li>
+        </ul>
+      </article>
+    </div>
+
+    <!-- Example destination detail layout (template) -->
+    <div class="destination-layout">
+      <div>
+        <h3>Sample destination page: Bali, Indonesia</h3>
+        <p class="sub">An easy, tropical introduction to Southeast Asia with beaches, temples, cafes, and waterfalls.</p>
+        <h4 style="margin-top:0.7rem;">Overview</h4>
+        <p>Bali combines culture, surf, rice terraces, and nightlife, making it ideal for first‑timers and frequent travelers alike.</p>
+
+        <h4 style="margin-top:0.7rem;">Best time to visit</h4>
+        <ul>
+          <li>April–June and September–October for good weather and fewer crowds.</li>
+          <li>July–August for peak season energy and events.</li>
+        </ul>
+
+        <h4 style="margin-top:0.7rem;">How to reach</h4>
+        <ul>
+          <li>Fly into Ngurah Rai International Airport (Denpasar) from major Asian hubs.</li>
+          <li>Use airport taxis or prepaid cabs to reach Canggu, Ubud, or Uluwatu.</li>
+        </ul>
+
+        <h4 style="margin-top:0.7rem;">Where to stay</h4>
+        <ul>
+          <li><strong>Budget</strong>: Hostels and guesthouses in Canggu and Ubud.</li>
+          <li><strong>Luxury</strong>: Cliff‑top resorts in Uluwatu or private villas with pools in Seminyak.</li>
+        </ul>
+
+        <h4 style="margin-top:0.7rem;">Things to do</h4>
+        <ul>
+          <li>Sunrise at Mount Batur, waterfalls near Ubud, and sunset at Tanah Lot.</li>
+          <li>Cafes, co‑working, and surf lessons in Canggu.</li>
+        </ul>
+
+        <h4 style="margin-top:0.7rem;">Food to try</h4>
+        <ul>
+          <li>Nasi goreng, mie goreng, babi guling, and fresh smoothie bowls.</li>
+        </ul>
+
+        <h4 style="margin-top:0.7rem;">Estimated trip cost (7 days)</h4>
+        <ul>
+          <li>Budget backpacker: $450–$650 including hostels and local food.</li>
+          <li>Comfort/luxury: $900–$1,500 with boutique stays and activities.</li>
+        </ul>
+
+        <h4 style="margin-top:0.7rem;">Safety tips</h4>
+        <ul>
+          <li>Wear helmets on scooters and avoid driving late at night after drinks.</li>
+          <li>Use ATMs attached to banks and carry basic travel insurance.</li>
+        </ul>
+      </div>
+      <aside class="destination-sidebar">
+        <strong>Map & essentials</strong>
+        <div class="map-embed">
+          <!-- Google Maps embed placeholder; replace with your real map embed. [web:5] -->
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126762.96617184075!2d115.0920031!3d-8.4095178!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd23d0a9b91b0a7%3A0x3030bfbcaf77250!2sBali%2C%20Indonesia!5e0!3m2!1sen!2sin!4v1700000000000"
+            width="100%"
+            height="100%"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+        <ul style="margin-top:0.7rem;">
+          <li>Visa‑on‑arrival for many nationalities (always check latest rules).</li>
+          <li>Preferred stay zones: Canggu, Ubud, Uluwatu.</li>
+          <li>Ideal duration: 5–10 days.</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ITINERARIES PAGE -->
+  <section id="itineraries" class="container reveal">
+    <div class="section-header">
+      <h2>Ready‑to‑use itineraries</h2>
+      <p>Pick from 3‑day, 5‑day, and 7‑day plans across budget, luxury, solo, and family‑friendly travel styles.</p>
+    </div>
+
+    <div class="itinerary-tabs">
+      <button class="pill active">3‑day</button>
+      <button class="pill">5‑day</button>
+      <button class="pill">7‑day</button>
+      <button class="pill">Budget</button>
+      <button class="pill">Luxury</button>
+      <button class="pill">Solo</button>
+      <button class="pill">Family</button>
+    </div>
+
+    <div class="itinerary-grid">
+      <article class="card">
+        <h3>3‑day Jaipur City Break</h3>
+        <div class="tag-row">
+          <span class="tag">India</span>
+          <span class="tag">Culture</span>
+          <span class="tag">Budget</span>
+        </div>
+        <p>Day‑wise plan covering Amber Fort, City Palace, local bazaars, and sunset viewpoints with food stops.</p>
+        <ul>
+          <li>Stay in a heritage haveli inside the old city.</li>
+          <li>Try lassi, kachori, and rooftop thali dinners.</li>
+          <li>Approx. cost: ₹8,000–₹14,000 per person.</li>
+        </ul>
+        <div class="meta-row">
+          <span>Map & metro routes included.</span>
+          <span>PDF download coming soon.</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>5‑day Bali Highlights</h3>
+        <div class="tag-row">
+          <span class="tag">Asia</span>
+          <span class="tag">Couples</span>
+          <span class="tag">Comfort</span>
+        </div>
+        <p>Split between Ubud and Canggu with waterfalls, rice terraces, cafes, and one relaxed beach day.</p>
+        <ul>
+          <li>2 nights in Ubud, 3 nights in Canggu.</li>
+          <li>Includes rough cost for stays, food, and scooters.</li>
+        </ul>
+        <div class="meta-row">
+          <span>Google Maps links attached.</span>
+          <span>From $550 pp.</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <h3>7‑day Swiss Rail Journey</h3>
+        <div class="tag-row">
+          <span class="tag">Europe</span>
+          <span class="tag">Scenic</span>
+          <span class="tag">Family</span>
+        </div>
+        <p>Train‑focused loop through Zurich, Lucerne, Interlaken, and Zermatt with lake cruises and mountain passes.</p>
+        <ul>
+          <li>Swiss Travel Pass vs point‑to‑point cost comparison.</li>
+          <li>Ideas for rainy‑day backups with kids.</li>
+        </ul>
+        <div class="meta-row">
+          <span>Approx. cost: €1,100–€1,600 pp.</span>
+          <span>Best: May–September.</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- BLOG PAGE -->
+  <section id="blog" class="container reveal">
+    <div class="section-header">
+      <h2>Travel blog & guides</h2>
+      <p>In‑depth travel hacks, visa and documentation guides, hotel reviews, backpacking tips, and best seasons to visit top destinations.</p>
+    </div>
+
+    <div class="blog-grid">
+      <article class="blog-card">
+        <img src="https://images.pexels.com/photos/2178742/pexels-photo-2178742.jpeg" alt="Traveler packing a suitcase" loading="lazy" />
+        <div class="blog-body">
+          <h3>Carry‑on only: 10 packing rules that actually work</h3>
+          <p>How to fit a week‑long trip into one cabin bag without feeling under‑prepared.</p>
+          <div class="blog-meta">
+            <span>Travel hacks</span>
+            <span>7 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card">
+        <img src="https://images.pexels.com/photos/1437493/pexels-photo-1437493.jpeg" alt="Passport and boarding pass" loading="lazy" />
+        <div class="blog-body">
+          <h3>Schengen visa guide for Indian travelers</h3>
+          <p>Step‑by‑step checklist from documents and appointments to cover letters and travel insurance.</p>
+          <div class="blog-meta">
+            <span>Visa & docs</span>
+            <span>9 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card">
+        <img src="https://images.pexels.com/photos/338504/pexels-photo-338504.jpeg" alt="Cozy boutique hotel room" loading="lazy" />
+        <div class="blog-body">
+          <h3>How to read between the lines of hotel reviews</h3>
+          <p>Red flags, green signals, and how to avoid over‑edited photos.</p>
+          <div class="blog-meta">
+            <span>Hotel reviews</span>
+            <span>6 min read</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="blog-card">
+        <img src="https://images.pexels.com/photos/2403201/pexels-photo-2403201.jpeg" alt="Backpacker walking through a city" loading="lazy" />
+        <div class="blog-body">
+          <h3>Backpacking Southeast Asia on ₹1,500 a day</h3>
+          <p>Route ideas, hostel tips, and daily cost targets for Thailand, Vietnam, and Cambodia.</p>
+          <div class="blog-meta">
+            <span>Backpacking</span>
+            <span>8 min read</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- Simple comments mock for a blog post -->
+    <div class="comments">
+      <strong>Recent comments</strong>
+      <div class="comment">
+        “The Schengen checklist made my visa process so much easier. Got approved on the first attempt!”
+        <small>— Neha • On Schengen visa guide</small>
+      </div>
+      <div class="comment">
+        “Loved the practical hostel tips. Felt like chatting with a seasoned backpacker friend.”
+        <small>— Luis • On Southeast Asia budget guide</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US PAGE -->
+  <section id="about" class="container reveal">
+    <div class="section-header">
+      <h2>About TravelWithCGJ</h2>
+      <p>The story, mission, and people behind the guides, stories, and itineraries you see on TravelWithCGJ.</p>
+    </div>
+    <div class="about-grid">
+      <div>
+        <span class="badge-mission">Mission</span>
+        <h3 style="margin-top:0.7rem;">Helping people travel smarter, safer, and happier</h3>
+        <p style="margin-top:0.5rem;">
+          TravelWithCGJ started as a personal notebook of itineraries and budget breakdowns and slowly turned into a community of curious travelers.
+          The goal is simple: less overwhelm, more meaningful experiences, and trips that feel like you—not like a rushed checklist.
+        </p>
+        <p style="margin-top:0.5rem;">
+          Every guide blends first‑hand experience, local recommendations, and practical details such as costs, connections, and safety.
+          The focus stays on clarity, honesty, and value so you can make confident decisions with limited time.
+        </p>
+      </div>
+      <aside class="about-card">
+        <h4>Meet the founder</h4>
+        <p style="margin-top:0.4rem;">
+          TravelWithCGJ is run by a traveler who loves slow travel, detailed planning, and hidden local experiences more than crowded checklists.
+        </p>
+        <ul style="margin-top:0.4rem;">
+          <li>Visited: 20+ countries and 22 Indian states.</li>
+          <li>Styles: Solo trips, couple getaways, and family holidays.</li>
+          <li>Special love for: Mountains, coastal food, and night trains.</li>
+        </ul>
+        <p style="margin-top:0.5rem;">
+          When not on the road, you’ll find CGJ refining itineraries, replying to reader emails, and helping people turn vague travel dreams into clear, bookable plans.
+        </p>
+        <p style="margin-top:0.5rem;">
+          For collaborations, media, or custom trip planning requests, use the contact form below or email
+          <strong>support@travelwithcgj.com</strong>.
+        </p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- CONTACT / SUPPORT PAGE -->
+  <section id="contact" class="container reveal">
+    <div class="section-header">
+      <h2>Contact & support</h2>
+      <p>Have a question, partnership idea, or need help customizing an itinerary? Reach out anytime.</p>
+    </div>
+    <div class="contact-grid">
+      <form>
+        <div class="form-grid">
+          <div>
+            <label for="name">Name</label>
+            <input id="name" class="input" type="text" placeholder="Your name" required />
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" class="input" type="email" placeholder="you@example.com" required />
+          </div>
+        </div>
+        <div style="margin-top:0.8rem;">
+          <label for="subject">Subject</label>
+          <input id="subject" class="input" type="text" placeholder="Trip question, collaboration, feedback..." required />
+        </div>
+        <div style="margin-top:0.8rem;">
+          <label for="message">Message</label>
+          <textarea id="message" placeholder="Share your travel plans, doubts, or ideas in as much detail as you like."></textarea>
+        </div>
+        <div style="margin-top:1rem;display:flex;gap:0.7rem;align-items:center;flex-wrap:wrap;">
+          <button class="btn-primary" type="submit">Send message</button>
+          <span style="font-size:0.8rem;color:var(--muted);">Replies usually within 24–48 hours.</span>
+        </div>
+      </form>
+
+      <aside class="contact-info">
+        <p><strong>Email</strong><br/>support@travelwithcgj.com</p>
+        <p style="margin-top:0.5rem;"><strong>Social</strong></p>
+        <div class="social-row">
+          <span class="social-pill">Instagram</span>
+          <span class="social-pill">YouTube</span>
+          <span class="social-pill">X (Twitter)</span>
+        </div>
+        <p style="margin-top:0.8rem;"><strong>Support topics</strong></p>
+        <ul>
+          <li>Questions about an itinerary or destination guide.</li>
+          <li>Hotel or activity recommendation requests.</li>
+          <li>Partnerships, media, and sponsored content.</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>TravelWithCGJ</h4>
+        <p>Premium travel guides, itineraries, and honest reviews built for Indian and global travelers who want more from every trip.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <div class="footer-links">
+          <a href="#destinations">Destinations</a>
+          <a href="#itineraries">Itineraries</a>
+          <a href="#blog">Blog</a>
+        </div>
+      </div>
+      <div>
+        <h4>Help</h4>
+        <div class="footer-links">
+          <a href="#contact">Contact & support</a>
+          <a href="#about">About</a>
+          <a href="#newsletter">Newsletter</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> TravelWithCGJ. All rights reserved.</span>
+      <span>Built to be fast, mobile‑first, and SEO‑friendly.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Scripts: basic UX, animations, simple CMS hooks -->
+<script>
+  // Mobile nav
+  function toggleNav() {
+    const nav = document.getElementById('navLinks');
+    nav.classList.toggle('open');
+  }
+
+  // Year
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Scroll reveal
+  const revealEls = document.querySelectorAll('.reveal');
+  const obs = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.12 }
+  );
+  revealEls.forEach((el) => obs.observe(el));
+
+  // Category filter placeholder (simple CMS‑friendly hook)
+  document.getElementById('categoryGrid').addEventListener('click', (e) => {
+    const card = e.target.closest('.category-card');
+    if (!card) return;
+    document
+      .querySelectorAll('.category-card')
+      .forEach((c) => c.classList.remove('active'));
+    card.classList.add('active');
+
+    const selected = card.dataset.category;
+    // In a real CMS, this would fetch/render destinations for `selected`.
+    console.log('Selected category:', selected);
+  });
+
+  // Global search placeholder hook
+  document.querySelector('.search-btn').addEventListener('click', (e) => {
+    e.preventDefault();
+    const query = document.querySelector('.search-input').value.trim();
+    if (!query) return;
+    // Replace with real search (Algolia, Elastic, or CMS query).
+    console.log('Search query:', query);
+  });
+</script>
+</body>
+</html>
